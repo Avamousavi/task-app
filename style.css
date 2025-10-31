@@ -1,0 +1,27 @@
+*, *::before, *::after{
+
+    box-sizing: border-box;
+}
+
+
+body{
+    margin: 10px;
+}
+
+
+p {
+    padding : 10px 20px 10px 20px; /* trble */  /* ya -> padding : 10px 20px; (vertical horizontal)*/
+    border: 5px solid gold; 
+    color: coral;
+}
+
+.box::before{
+    content: 'hello';
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: gold;
+    box-sizing: border-box; /*border box ke mizani, border ba height va weight tatbigh dade mishe*/
+}
